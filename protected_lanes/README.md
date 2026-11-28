@@ -40,3 +40,5 @@ Block expansion follows the identity-initialized adaptation approach in LLaMA Pr
 ## Verification
 
 Run `python3 protected_lanes/verify.py` from the repository root. The verifier checks the pinned run receipts, shared step and token counts, reconstructs the endpoint table from validation logs, and checks the registered decision. Source code for the main runs and the initial learning-rate pilot is archived. [Main source and protocol](source.zip) · [Pilot source](pilot-source.zip) · [CPU verifier](verify.py)
+
+[Pubroot submission and review](https://github.com/buildngrowsv/pubroot-website/issues/597)
