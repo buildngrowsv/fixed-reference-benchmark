@@ -1,0 +1,1702 @@
+{
+  "source_revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+  "arms": {
+    "full": {
+      "receipt": {
+        "job": "prog-e2-full",
+        "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+        "attempt": 1,
+        "status": "done",
+        "started": "2026-11-21T06:02:03+00:00",
+        "finished": "2026-11-21T07:35:26+00:00",
+        "exit": 0
+      },
+      "receipt_sha256": "d6903d17e09f200c9525259f2753016d23de8f0a52b32584965b563745b4a110",
+      "result_sha256": "853e91eba1ba6b732a5f84af43ef295f0c47fe07f6143b8d3fcce16261561a51",
+      "result": {
+        "decision": "trained",
+        "arm": "full",
+        "model": "qwen0.5b",
+        "curve": [
+          {
+            "step": 0,
+            "tokens": 0,
+            "icelandic": 4.421545937657356,
+            "english": 2.7734135538339615,
+            "python": 1.0341539774090052,
+            "arc_easy": 0.544,
+            "hellaswag": 0.51
+          },
+          {
+            "step": 500,
+            "tokens": 8192000,
+            "icelandic": 5.931557089090347,
+            "english": 3.0835872441530228,
+            "python": 1.2114330418407917,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1000,
+            "tokens": 16384000,
+            "icelandic": 7.91648343205452,
+            "english": 4.613912001252174,
+            "python": 2.613413318991661,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1500,
+            "tokens": 24576000,
+            "icelandic": 7.100162655115128,
+            "english": 5.433824509382248,
+            "python": 4.332283452153206,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 2000,
+            "tokens": 32768000,
+            "icelandic": 6.261277973651886,
+            "english": 5.342249900102615,
+            "python": 3.7497938573360443,
+            "arc_easy": 0.372,
+            "hellaswag": 0.284
+          },
+          {
+            "step": 2500,
+            "tokens": 40960000,
+            "icelandic": 8.687566816806793,
+            "english": 4.924955129623413,
+            "python": 2.6548201888799667,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3000,
+            "tokens": 49152000,
+            "icelandic": 7.961533635854721,
+            "english": 4.720709249377251,
+            "python": 2.5765006989240646,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3500,
+            "tokens": 57344000,
+            "icelandic": 9.720008254051208,
+            "english": 4.99943870306015,
+            "python": 2.7721910551190376,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4000,
+            "tokens": 65536000,
+            "icelandic": 11.980096757411957,
+            "english": 4.902736783027649,
+            "python": 2.8259880542755127,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4500,
+            "tokens": 73728000,
+            "icelandic": 12.006308555603027,
+            "english": 4.808217883110046,
+            "python": 2.707880772650242,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4882,
+            "tokens": 79986688,
+            "icelandic": 12.309123456478119,
+            "english": 4.951376020908356,
+            "python": 2.703671306371689,
+            "arc_easy": 0.39,
+            "hellaswag": 0.298
+          }
+        ],
+        "trainable_params": 494032768,
+        "lr": 1e-05,
+        "steps": 4882,
+        "planned_steps": 4882,
+        "tokens": 79986688,
+        "stopped_early": false,
+        "diverged": false,
+        "start": {
+          "time": 23.1,
+          "kind": "eval",
+          "step": 0,
+          "tokens": 0,
+          "train_loss": null,
+          "icelandic": 4.421545937657356,
+          "english": 2.7734135538339615,
+          "python": 1.0341539774090052,
+          "arc_easy": 0.544,
+          "hellaswag": 0.51
+        },
+        "end": {
+          "time": 5596.9,
+          "kind": "eval",
+          "step": 4882,
+          "tokens": 79986688,
+          "train_loss": 12.085581541061401,
+          "icelandic": 12.309123456478119,
+          "english": 4.951376020908356,
+          "python": 2.703671306371689,
+          "arc_easy": 0.39,
+          "hellaswag": 0.298
+        },
+        "icelandic_gain": -7.887577518820763,
+        "forgetting": 1.923739898018539,
+        "benchmarks": {
+          "arc_easy": [
+            0.544,
+            0.39
+          ],
+          "hellaswag": [
+            0.51,
+            0.298
+          ]
+        },
+        "english_change": 2.1779624670743942,
+        "python_change": 1.6695173289626837
+      },
+      "packages": {
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "numpy": "2.5.5",
+        "transformers": "5.23.0",
+        "tokenizers": "0.23.3"
+      }
+    },
+    "replay": {
+      "receipt": {
+        "job": "prog-e2-replay",
+        "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+        "attempt": 1,
+        "status": "done",
+        "started": "2026-11-21T07:35:26+00:00",
+        "finished": "2026-11-21T09:08:57+00:00",
+        "exit": 0
+      },
+      "receipt_sha256": "4ba7479f97ed1cc7ec7ebf6a69dbb45383164aa3bc1f90fd983ad7fc22e15298",
+      "result_sha256": "74f845c860b1a64dd1bb77ef441762ce5ecde2380a3fd4f704a7b67b2cd01c97",
+      "result": {
+        "decision": "trained",
+        "arm": "replay",
+        "model": "qwen0.5b",
+        "curve": [
+          {
+            "step": 0,
+            "tokens": 0,
+            "icelandic": 4.421545937657356,
+            "english": 2.7734135538339615,
+            "python": 1.0341539774090052,
+            "arc_easy": 0.544,
+            "hellaswag": 0.51
+          },
+          {
+            "step": 500,
+            "tokens": 8192000,
+            "icelandic": 3.7272084802389145,
+            "english": 2.920548513531685,
+            "python": 1.1319479085505009,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1000,
+            "tokens": 16384000,
+            "icelandic": 3.1663205474615097,
+            "english": 2.8842406272888184,
+            "python": 1.110961202532053,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1500,
+            "tokens": 24576000,
+            "icelandic": 3.1061680763959885,
+            "english": 2.9152203649282455,
+            "python": 1.1237854715436697,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 2000,
+            "tokens": 32768000,
+            "icelandic": 3.1196627020835876,
+            "english": 2.932586222887039,
+            "python": 1.129171608015895,
+            "arc_easy": 0.616,
+            "hellaswag": 0.486
+          },
+          {
+            "step": 2500,
+            "tokens": 40960000,
+            "icelandic": 5.5279713571071625,
+            "english": 3.177266091108322,
+            "python": 1.1577406227588654,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3000,
+            "tokens": 49152000,
+            "icelandic": 8.296842843294144,
+            "english": 8.318041563034058,
+            "python": 2.44082410633564,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3500,
+            "tokens": 57344000,
+            "icelandic": 8.97140896320343,
+            "english": 4.265266075730324,
+            "python": 2.9584827199578285,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4000,
+            "tokens": 65536000,
+            "icelandic": 10.197865843772888,
+            "english": 10.838231921195984,
+            "python": 7.890525430440903,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4500,
+            "tokens": 73728000,
+            "icelandic": 10.661294639110565,
+            "english": 11.830706059932709,
+            "python": 8.2720408141613,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4882,
+            "tokens": 79986688,
+            "icelandic": 12.017264723777771,
+            "english": 12.606082320213318,
+            "python": 10.104651689529419,
+            "arc_easy": 0.486,
+            "hellaswag": 0.274
+          }
+        ],
+        "trainable_params": 494032768,
+        "lr": 1e-05,
+        "steps": 4882,
+        "planned_steps": 4882,
+        "tokens": 79986688,
+        "stopped_early": false,
+        "diverged": false,
+        "start": {
+          "time": 31.8,
+          "kind": "eval",
+          "step": 0,
+          "tokens": 0,
+          "train_loss": null,
+          "icelandic": 4.421545937657356,
+          "english": 2.7734135538339615,
+          "python": 1.0341539774090052,
+          "arc_easy": 0.544,
+          "hellaswag": 0.51
+        },
+        "end": {
+          "time": 5606.5,
+          "kind": "eval",
+          "step": 4882,
+          "tokens": 79986688,
+          "train_loss": 11.827245950698853,
+          "icelandic": 12.017264723777771,
+          "english": 12.606082320213318,
+          "python": 10.104651689529419,
+          "arc_easy": 0.486,
+          "hellaswag": 0.274
+        },
+        "icelandic_gain": -7.595718786120415,
+        "forgetting": 9.451583239249885,
+        "benchmarks": {
+          "arc_easy": [
+            0.544,
+            0.486
+          ],
+          "hellaswag": [
+            0.51,
+            0.274
+          ]
+        },
+        "english_change": 9.832668766379356,
+        "python_change": 9.070497712120414
+      },
+      "packages": {
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "numpy": "2.5.5",
+        "transformers": "5.23.0",
+        "tokenizers": "0.23.3"
+      }
+    },
+    "lora": {
+      "receipt": {
+        "job": "prog-e2-lora",
+        "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+        "attempt": 1,
+        "status": "done",
+        "started": "2026-11-21T09:08:58+00:00",
+        "finished": "2026-11-21T10:20:05+00:00",
+        "exit": 0
+      },
+      "receipt_sha256": "1cfe01ba3e508465e00333788a027f76b8e8618d886367a724080ace500f074f",
+      "result_sha256": "f20655540f4bde88de0a4742d2ec09798d760f718003d7963bcb9554df12cde7",
+      "result": {
+        "decision": "trained",
+        "arm": "lora",
+        "model": "qwen0.5b",
+        "curve": [
+          {
+            "step": 0,
+            "tokens": 0,
+            "icelandic": 4.421545937657356,
+            "english": 2.7734135538339615,
+            "python": 1.0341539774090052,
+            "arc_easy": 0.544,
+            "hellaswag": 0.51
+          },
+          {
+            "step": 500,
+            "tokens": 8192000,
+            "icelandic": 6.641387104988098,
+            "english": 10.989240109920502,
+            "python": 10.493757486343384,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1000,
+            "tokens": 16384000,
+            "icelandic": 4.0627239644527435,
+            "english": 6.735491067171097,
+            "python": 7.341910868883133,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1500,
+            "tokens": 24576000,
+            "icelandic": 3.664369285106659,
+            "english": 6.3661646246910095,
+            "python": 6.750827938318253,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 2000,
+            "tokens": 32768000,
+            "icelandic": 3.486956015229225,
+            "english": 6.223021447658539,
+            "python": 6.536891520023346,
+            "arc_easy": 0.262,
+            "hellaswag": 0.226
+          },
+          {
+            "step": 2500,
+            "tokens": 40960000,
+            "icelandic": 3.384851962327957,
+            "english": 6.141618013381958,
+            "python": 6.437132269144058,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3000,
+            "tokens": 49152000,
+            "icelandic": 3.313188672065735,
+            "english": 6.085309386253357,
+            "python": 6.3002267479896545,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3500,
+            "tokens": 57344000,
+            "icelandic": 3.2621320337057114,
+            "english": 6.024076730012894,
+            "python": 6.108250707387924,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4000,
+            "tokens": 65536000,
+            "icelandic": 3.2303251922130585,
+            "english": 5.997147798538208,
+            "python": 6.081321865320206,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4500,
+            "tokens": 73728000,
+            "icelandic": 3.210011303424835,
+            "english": 5.974640339612961,
+            "python": 6.006813794374466,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4882,
+            "tokens": 79986688,
+            "icelandic": 3.2003825306892395,
+            "english": 5.97015255689621,
+            "python": 5.982726067304611,
+            "arc_easy": 0.258,
+            "hellaswag": 0.232
+          }
+        ],
+        "trainable_params": 35192832,
+        "lr": 0.0001,
+        "steps": 4882,
+        "planned_steps": 4882,
+        "tokens": 79986688,
+        "stopped_early": false,
+        "diverged": false,
+        "start": {
+          "time": 23.9,
+          "kind": "eval",
+          "step": 0,
+          "tokens": 0,
+          "train_loss": null,
+          "icelandic": 4.421545937657356,
+          "english": 2.7734135538339615,
+          "python": 1.0341539774090052,
+          "arc_easy": 0.544,
+          "hellaswag": 0.51
+        },
+        "end": {
+          "time": 4264.0,
+          "kind": "eval",
+          "step": 4882,
+          "tokens": 79986688,
+          "train_loss": 3.10571950674057,
+          "icelandic": 3.2003825306892395,
+          "english": 5.97015255689621,
+          "python": 5.982726067304611,
+          "arc_easy": 0.258,
+          "hellaswag": 0.232
+        },
+        "icelandic_gain": 1.2211634069681168,
+        "forgetting": 4.072655546478927,
+        "benchmarks": {
+          "arc_easy": [
+            0.544,
+            0.258
+          ],
+          "hellaswag": [
+            0.51,
+            0.232
+          ]
+        },
+        "english_change": 3.1967390030622482,
+        "python_change": 4.948572089895606
+      },
+      "packages": {
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "numpy": "2.5.5",
+        "transformers": "5.23.0",
+        "tokenizers": "0.23.3"
+      }
+    },
+    "blockexp": {
+      "receipt": {
+        "job": "prog-e2-blockexp",
+        "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+        "attempt": 1,
+        "status": "done",
+        "started": "2026-11-21T10:20:05+00:00",
+        "finished": "2026-11-21T11:12:44+00:00",
+        "exit": 0
+      },
+      "receipt_sha256": "6aa3b4533b1a5d42cf565bee2ccc5125ccbedd28046d1aefd3cac060472fb6af",
+      "result_sha256": "d0c4d3a31ec8f969841bb1c9cc218de596c974353d264627fc4e40b30a3fe677",
+      "result": {
+        "decision": "trained",
+        "arm": "blockexp",
+        "model": "qwen0.5b",
+        "curve": [
+          {
+            "step": 0,
+            "tokens": 0,
+            "icelandic": 4.421545937657356,
+            "english": 2.7734135538339615,
+            "python": 1.0341539774090052,
+            "arc_easy": 0.544,
+            "hellaswag": 0.51
+          },
+          {
+            "step": 500,
+            "tokens": 8192000,
+            "icelandic": 3.458710864186287,
+            "english": 2.978446841239929,
+            "python": 1.141143400222063,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1000,
+            "tokens": 16384000,
+            "icelandic": 3.853337988257408,
+            "english": 2.993072524666786,
+            "python": 1.1625822726637125,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1500,
+            "tokens": 24576000,
+            "icelandic": 4.005231067538261,
+            "english": 2.9595481753349304,
+            "python": 1.138337405398488,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 2000,
+            "tokens": 32768000,
+            "icelandic": 4.523743659257889,
+            "english": 3.147388368844986,
+            "python": 1.207466784864664,
+            "arc_easy": 0.52,
+            "hellaswag": 0.474
+          },
+          {
+            "step": 2500,
+            "tokens": 40960000,
+            "icelandic": 4.404029801487923,
+            "english": 3.0794829428195953,
+            "python": 1.192510211840272,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3000,
+            "tokens": 49152000,
+            "icelandic": 3.7857020795345306,
+            "english": 2.9935670346021652,
+            "python": 1.1566953361034393,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3500,
+            "tokens": 57344000,
+            "icelandic": 3.741280123591423,
+            "english": 3.093868926167488,
+            "python": 1.2331934608519077,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4000,
+            "tokens": 65536000,
+            "icelandic": 3.6985924541950226,
+            "english": 3.0963065028190613,
+            "python": 1.2353114690631628,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4500,
+            "tokens": 73728000,
+            "icelandic": 3.678645685315132,
+            "english": 3.1114604473114014,
+            "python": 1.2560784667730331,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4882,
+            "tokens": 79986688,
+            "icelandic": 3.644920289516449,
+            "english": 3.098176807165146,
+            "python": 1.2461348436772823,
+            "arc_easy": 0.51,
+            "hellaswag": 0.464
+          }
+        ],
+        "trainable_params": 44737152,
+        "lr": 3e-05,
+        "steps": 4882,
+        "planned_steps": 4882,
+        "tokens": 79986688,
+        "stopped_early": false,
+        "diverged": false,
+        "start": {
+          "time": 26.5,
+          "kind": "eval",
+          "step": 0,
+          "tokens": 0,
+          "train_loss": null,
+          "icelandic": 4.421545937657356,
+          "english": 2.7734135538339615,
+          "python": 1.0341539774090052,
+          "arc_easy": 0.544,
+          "hellaswag": 0.51
+        },
+        "end": {
+          "time": 3154.4,
+          "kind": "eval",
+          "step": 4882,
+          "tokens": 79986688,
+          "train_loss": 3.492499351501465,
+          "icelandic": 3.644920289516449,
+          "english": 3.098176807165146,
+          "python": 1.2461348436772823,
+          "arc_easy": 0.51,
+          "hellaswag": 0.464
+        },
+        "icelandic_gain": 0.7766256481409073,
+        "forgetting": 0.2683720597997308,
+        "benchmarks": {
+          "arc_easy": [
+            0.544,
+            0.51
+          ],
+          "hellaswag": [
+            0.51,
+            0.464
+          ]
+        },
+        "english_change": 0.3247632533311844,
+        "python_change": 0.21198086626827717
+      },
+      "packages": {
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "numpy": "2.5.5",
+        "transformers": "5.23.0",
+        "tokenizers": "0.23.3"
+      }
+    },
+    "lane": {
+      "receipt": {
+        "job": "prog-e2-lane",
+        "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+        "attempt": 1,
+        "status": "done",
+        "started": "2026-11-21T11:12:44+00:00",
+        "finished": "2026-11-21T11:45:42+00:00",
+        "exit": 0
+      },
+      "receipt_sha256": "d7e824a36d1e617018ec9f88ec86afee0f0552759113320ceaef5f1e795c61f5",
+      "result_sha256": "7f0de80e7fa44db5a6f9b04a8a80dbc042840e90fa50a5a9a14a4c6a3cfbd39d",
+      "result": {
+        "decision": "trained",
+        "arm": "lane",
+        "model": "qwen0.5b",
+        "curve": [
+          {
+            "step": 0,
+            "tokens": 0,
+            "icelandic": 4.421545937657356,
+            "english": 2.7734135538339615,
+            "python": 1.0341539774090052,
+            "arc_easy": 0.544,
+            "hellaswag": 0.51
+          },
+          {
+            "step": 500,
+            "tokens": 8192000,
+            "icelandic": 3.063139393925667,
+            "english": 2.9205470234155655,
+            "python": 1.1394043900072575,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1000,
+            "tokens": 16384000,
+            "icelandic": 2.890977367758751,
+            "english": 2.9571970254182816,
+            "python": 1.154221136122942,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1500,
+            "tokens": 24576000,
+            "icelandic": 2.8175213783979416,
+            "english": 2.9330800026655197,
+            "python": 1.1534156259149313,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 2000,
+            "tokens": 32768000,
+            "icelandic": 2.7605050206184387,
+            "english": 2.9480143040418625,
+            "python": 1.160138987004757,
+            "arc_easy": 0.494,
+            "hellaswag": 0.506
+          },
+          {
+            "step": 2500,
+            "tokens": 40960000,
+            "icelandic": 2.7151786983013153,
+            "english": 2.9263162314891815,
+            "python": 1.147156037390232,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3000,
+            "tokens": 49152000,
+            "icelandic": 2.6776225715875626,
+            "english": 2.9166072458028793,
+            "python": 1.1605935543775558,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3500,
+            "tokens": 57344000,
+            "icelandic": 2.6481263041496277,
+            "english": 2.9020356237888336,
+            "python": 1.148791091516614,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4000,
+            "tokens": 65536000,
+            "icelandic": 2.625960409641266,
+            "english": 2.8960413336753845,
+            "python": 1.1407265309244394,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4500,
+            "tokens": 73728000,
+            "icelandic": 2.6131432950496674,
+            "english": 2.8869274258613586,
+            "python": 1.132554130628705,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4882,
+            "tokens": 79986688,
+            "icelandic": 2.6054696142673492,
+            "english": 2.8836428374052048,
+            "python": 1.12954830378294,
+            "arc_easy": 0.494,
+            "hellaswag": 0.51
+          }
+        ],
+        "trainable_params": 34860032,
+        "lr": 0.001,
+        "steps": 4882,
+        "planned_steps": 4882,
+        "tokens": 79986688,
+        "stopped_early": false,
+        "diverged": false,
+        "start": {
+          "time": 25.3,
+          "kind": "eval",
+          "step": 0,
+          "tokens": 0,
+          "train_loss": null,
+          "icelandic": 4.421545937657356,
+          "english": 2.7734135538339615,
+          "python": 1.0341539774090052,
+          "arc_easy": 0.544,
+          "hellaswag": 0.51
+        },
+        "end": {
+          "time": 1972.5,
+          "kind": "eval",
+          "step": 4882,
+          "tokens": 79986688,
+          "train_loss": 2.517723500728607,
+          "icelandic": 2.6054696142673492,
+          "english": 2.8836428374052048,
+          "python": 1.12954830378294,
+          "arc_easy": 0.494,
+          "hellaswag": 0.51
+        },
+        "icelandic_gain": 1.816076323390007,
+        "forgetting": 0.10281180497258902,
+        "benchmarks": {
+          "arc_easy": [
+            0.544,
+            0.494
+          ],
+          "hellaswag": [
+            0.51,
+            0.51
+          ]
+        },
+        "english_change": 0.11022928357124329,
+        "python_change": 0.09539432637393475
+      },
+      "packages": {
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "numpy": "2.5.5",
+        "transformers": "5.23.0",
+        "tokenizers": "0.23.3"
+      }
+    },
+    "lane-doors": {
+      "receipt": {
+        "job": "prog-e2-lane-doors",
+        "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+        "attempt": 1,
+        "status": "done",
+        "started": "2026-11-21T11:45:42+00:00",
+        "finished": "2026-11-21T12:43:01+00:00",
+        "exit": 0
+      },
+      "receipt_sha256": "381b2fe494020cf95e7fe21130b79ae90d02d5137344bade064760b64b912934",
+      "result_sha256": "0617b07bb15c7a47261abc522b5b2007dc454f3d055160a0105ce036c0236cb7",
+      "result": {
+        "decision": "trained",
+        "arm": "lane_doors",
+        "model": "qwen0.5b",
+        "curve": [
+          {
+            "step": 0,
+            "tokens": 0,
+            "icelandic": 4.421545937657356,
+            "english": 2.7734135538339615,
+            "python": 1.0341539774090052,
+            "arc_easy": 0.544,
+            "hellaswag": 0.51
+          },
+          {
+            "step": 500,
+            "tokens": 8192000,
+            "icelandic": 4.387681379914284,
+            "english": 8.104829281568527,
+            "python": 9.695766866207123,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1000,
+            "tokens": 16384000,
+            "icelandic": 6.716494262218475,
+            "english": 11.450839281082153,
+            "python": 11.712596654891968,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1500,
+            "tokens": 24576000,
+            "icelandic": 3.989049941301346,
+            "english": 7.413098514080048,
+            "python": 8.953236192464828,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 2000,
+            "tokens": 32768000,
+            "icelandic": 5.708138704299927,
+            "english": 11.505431294441223,
+            "python": 10.95973426103592,
+            "arc_easy": 0.244,
+            "hellaswag": 0.274
+          },
+          {
+            "step": 2500,
+            "tokens": 40960000,
+            "icelandic": 5.995956003665924,
+            "english": 11.033142387866974,
+            "python": 11.183633744716644,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3000,
+            "tokens": 49152000,
+            "icelandic": 6.377820611000061,
+            "english": 11.362313985824585,
+            "python": 11.810114920139313,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3500,
+            "tokens": 57344000,
+            "icelandic": 4.293239235877991,
+            "english": 7.744154751300812,
+            "python": 9.257718324661255,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4000,
+            "tokens": 65536000,
+            "icelandic": 4.061631590127945,
+            "english": 7.4786147475242615,
+            "python": 9.012474775314331,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4500,
+            "tokens": 73728000,
+            "icelandic": 4.011077553033829,
+            "english": 7.381526529788971,
+            "python": 8.968503892421722,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4882,
+            "tokens": 79986688,
+            "icelandic": 3.925754100084305,
+            "english": 7.2654028832912445,
+            "python": 8.93823429942131,
+            "arc_easy": 0.226,
+            "hellaswag": 0.274
+          }
+        ],
+        "trainable_params": 35548160,
+        "lr": 0.001,
+        "steps": 4882,
+        "planned_steps": 4882,
+        "tokens": 79986688,
+        "stopped_early": false,
+        "diverged": false,
+        "start": {
+          "time": 24.6,
+          "kind": "eval",
+          "step": 0,
+          "tokens": 0,
+          "train_loss": null,
+          "icelandic": 4.421545937657356,
+          "english": 2.7734135538339615,
+          "python": 1.0341539774090052,
+          "arc_easy": 0.544,
+          "hellaswag": 0.51
+        },
+        "end": {
+          "time": 3435.1,
+          "kind": "eval",
+          "step": 4882,
+          "tokens": 79986688,
+          "train_loss": 3.776082158088684,
+          "icelandic": 3.925754100084305,
+          "english": 7.2654028832912445,
+          "python": 8.93823429942131,
+          "arc_easy": 0.226,
+          "hellaswag": 0.274
+        },
+        "icelandic_gain": 0.49579183757305145,
+        "forgetting": 6.198034825734794,
+        "benchmarks": {
+          "arc_easy": [
+            0.544,
+            0.226
+          ],
+          "hellaswag": [
+            0.51,
+            0.274
+          ]
+        },
+        "english_change": 4.491989329457283,
+        "python_change": 7.904080322012305
+      },
+      "packages": {
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "numpy": "2.5.5",
+        "transformers": "5.23.0",
+        "tokenizers": "0.23.3"
+      }
+    },
+    "lane-wormholes": {
+      "receipt": {
+        "job": "prog-e2-lane-wormholes",
+        "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+        "attempt": 1,
+        "status": "done",
+        "started": "2026-11-21T12:43:01+00:00",
+        "finished": "2026-11-21T13:20:43+00:00",
+        "exit": 0
+      },
+      "receipt_sha256": "acc6e0479f952324f8caaeb3585d5de554632f211acc2e27bc9d4ab9f73cd9df",
+      "result_sha256": "85e886245e49b1de59041f3e20e8a2873094b4d9367f883a2b7ad40b2fade64f",
+      "result": {
+        "decision": "trained",
+        "arm": "lane_wormholes",
+        "model": "qwen0.5b",
+        "curve": [
+          {
+            "step": 0,
+            "tokens": 0,
+            "icelandic": 4.421545937657356,
+            "english": 2.7734135538339615,
+            "python": 1.0341539774090052,
+            "arc_easy": 0.544,
+            "hellaswag": 0.51
+          },
+          {
+            "step": 500,
+            "tokens": 8192000,
+            "icelandic": 3.065450131893158,
+            "english": 2.944662317633629,
+            "python": 1.1426080018281937,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1000,
+            "tokens": 16384000,
+            "icelandic": 2.9021608531475067,
+            "english": 2.953265905380249,
+            "python": 1.1456810291856527,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1500,
+            "tokens": 24576000,
+            "icelandic": 2.8350672721862793,
+            "english": 2.934365913271904,
+            "python": 1.1467252112925053,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 2000,
+            "tokens": 32768000,
+            "icelandic": 2.7796951830387115,
+            "english": 2.928758919239044,
+            "python": 1.1416581328958273,
+            "arc_easy": 0.53,
+            "hellaswag": 0.512
+          },
+          {
+            "step": 2500,
+            "tokens": 40960000,
+            "icelandic": 2.7369226068258286,
+            "english": 2.91804800927639,
+            "python": 1.137983813881874,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3000,
+            "tokens": 49152000,
+            "icelandic": 2.7010349482297897,
+            "english": 2.909254014492035,
+            "python": 1.1427201200276613,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3500,
+            "tokens": 57344000,
+            "icelandic": 2.6729445457458496,
+            "english": 2.893244445323944,
+            "python": 1.137276541441679,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4000,
+            "tokens": 65536000,
+            "icelandic": 2.6524655520915985,
+            "english": 2.887692779302597,
+            "python": 1.1297298893332481,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4500,
+            "tokens": 73728000,
+            "icelandic": 2.638896197080612,
+            "english": 2.878437265753746,
+            "python": 1.1210791114717722,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4882,
+            "tokens": 79986688,
+            "icelandic": 2.6304897367954254,
+            "english": 2.878515675663948,
+            "python": 1.122918700799346,
+            "arc_easy": 0.524,
+            "hellaswag": 0.5
+          }
+        ],
+        "trainable_params": 56901632,
+        "lr": 0.001,
+        "steps": 4882,
+        "planned_steps": 4882,
+        "tokens": 79986688,
+        "stopped_early": false,
+        "diverged": false,
+        "start": {
+          "time": 30.8,
+          "kind": "eval",
+          "step": 0,
+          "tokens": 0,
+          "train_loss": null,
+          "icelandic": 4.421545937657356,
+          "english": 2.7734135538339615,
+          "python": 1.0341539774090052,
+          "arc_easy": 0.544,
+          "hellaswag": 0.51
+        },
+        "end": {
+          "time": 2253.9,
+          "kind": "eval",
+          "step": 4882,
+          "tokens": 79986688,
+          "train_loss": 2.5485771894454956,
+          "icelandic": 2.6304897367954254,
+          "english": 2.878515675663948,
+          "python": 1.122918700799346,
+          "arc_easy": 0.524,
+          "hellaswag": 0.5
+        },
+        "icelandic_gain": 1.7910562008619308,
+        "forgetting": 0.09693342261016369,
+        "benchmarks": {
+          "arc_easy": [
+            0.544,
+            0.524
+          ],
+          "hellaswag": [
+            0.51,
+            0.5
+          ]
+        },
+        "english_change": 0.10510212182998657,
+        "python_change": 0.0887647233903408
+      },
+      "packages": {
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "numpy": "2.5.5",
+        "transformers": "5.23.0",
+        "tokenizers": "0.23.3"
+      }
+    },
+    "lane128": {
+      "receipt": {
+        "job": "prog-e2-lane128",
+        "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+        "attempt": 1,
+        "status": "done",
+        "started": "2026-11-21T13:20:43+00:00",
+        "finished": "2026-11-21T13:52:17+00:00",
+        "exit": 0
+      },
+      "receipt_sha256": "49efbdd98d32b7eed6256a8fc13603677607cc7096b91df10c8d84f06a8f8b00",
+      "result_sha256": "1a9d60dc048ede14aedb3544bf22f53ff7185ddcf8f9c39fb9594a8908cfc0fd",
+      "result": {
+        "decision": "trained",
+        "arm": "lane128",
+        "model": "qwen0.5b",
+        "curve": [
+          {
+            "step": 0,
+            "tokens": 0,
+            "icelandic": 4.421545937657356,
+            "english": 2.7734135538339615,
+            "python": 1.0341539774090052,
+            "arc_easy": 0.544,
+            "hellaswag": 0.51
+          },
+          {
+            "step": 500,
+            "tokens": 8192000,
+            "icelandic": 3.0844219774007797,
+            "english": 2.871711805462837,
+            "python": 1.1044455766677856,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1000,
+            "tokens": 16384000,
+            "icelandic": 2.938790112733841,
+            "english": 2.8984115719795227,
+            "python": 1.1119495835155249,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1500,
+            "tokens": 24576000,
+            "icelandic": 2.8730217963457108,
+            "english": 2.879585772752762,
+            "python": 1.1073679253458977,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 2000,
+            "tokens": 32768000,
+            "icelandic": 2.8226685374975204,
+            "english": 2.881745144724846,
+            "python": 1.107358230277896,
+            "arc_easy": 0.518,
+            "hellaswag": 0.494
+          },
+          {
+            "step": 2500,
+            "tokens": 40960000,
+            "icelandic": 2.786327973008156,
+            "english": 2.8778786063194275,
+            "python": 1.1060650162398815,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3000,
+            "tokens": 49152000,
+            "icelandic": 2.75395967066288,
+            "english": 2.875816971063614,
+            "python": 1.1069513037800789,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3500,
+            "tokens": 57344000,
+            "icelandic": 2.7329865097999573,
+            "english": 2.8676671385765076,
+            "python": 1.1032421085983515,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4000,
+            "tokens": 65536000,
+            "icelandic": 2.714939668774605,
+            "english": 2.867215111851692,
+            "python": 1.1037891898304224,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4500,
+            "tokens": 73728000,
+            "icelandic": 2.7056075632572174,
+            "english": 2.861447364091873,
+            "python": 1.1003577206283808,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 4882,
+            "tokens": 79986688,
+            "icelandic": 2.698482468724251,
+            "english": 2.861287221312523,
+            "python": 1.0999041069298983,
+            "arc_easy": 0.524,
+            "hellaswag": 0.508
+          }
+        ],
+        "trainable_params": 14295040,
+        "lr": 0.001,
+        "steps": 4882,
+        "planned_steps": 4882,
+        "tokens": 79986688,
+        "stopped_early": false,
+        "diverged": false,
+        "start": {
+          "time": 35.3,
+          "kind": "eval",
+          "step": 0,
+          "tokens": 0,
+          "train_loss": null,
+          "icelandic": 4.421545937657356,
+          "english": 2.7734135538339615,
+          "python": 1.0341539774090052,
+          "arc_easy": 0.544,
+          "hellaswag": 0.51
+        },
+        "end": {
+          "time": 1888.9,
+          "kind": "eval",
+          "step": 4882,
+          "tokens": 79986688,
+          "train_loss": 2.6144714951515198,
+          "icelandic": 2.698482468724251,
+          "english": 2.861287221312523,
+          "python": 1.0999041069298983,
+          "arc_easy": 0.524,
+          "hellaswag": 0.508
+        },
+        "icelandic_gain": 1.7230634689331055,
+        "forgetting": 0.07681189849972725,
+        "benchmarks": {
+          "arc_easy": [
+            0.544,
+            0.524
+          ],
+          "hellaswag": [
+            0.51,
+            0.508
+          ]
+        },
+        "english_change": 0.0878736674785614,
+        "python_change": 0.0657501295208931
+      },
+      "packages": {
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "numpy": "2.5.5",
+        "transformers": "5.23.0",
+        "tokenizers": "0.23.3"
+      }
+    }
+  },
+  "pilot": {
+    "receipt": {
+      "job": "prog-e2-lr-pilot",
+      "revision": "7763e5287aa92508a3a3b289ec14711e1bf1c2df",
+      "attempt": 2,
+      "status": "done",
+      "started": "2026-11-21T00:30:09+00:00",
+      "finished": "2026-11-21T01:31:18+00:00",
+      "exit": 0
+    },
+    "receipt_sha256": "b7ee6d13b7f7514eb8473fd9813d659f80493dd94cf7a998b5f93488ef903cda",
+    "result_sha256": "3fdd3a3c218a33255109b4260cb7ace406d2f3ae3b0a9de21b728e3d92744f25",
+    "result": {
+      "decision": "lrs_selected",
+      "lr": {
+        "full": 1e-05,
+        "lora": 0.0001,
+        "blockexp": 3e-05,
+        "lane": 0.001,
+        "replay": 1e-05,
+        "lane_doors": 0.001,
+        "lane_wormholes": 0.001,
+        "lane128": 0.001
+      }
+    },
+    "packages": {
+      "mlx": "0.32.4",
+      "mlx_lm": "0.32.2",
+      "numpy": "2.5.5",
+      "transformers": "5.23.0",
+      "tokenizers": "0.23.3"
+    }
+  },
+  "summary": {
+    "receipt": {
+      "job": "prog-e2-summary",
+      "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+      "attempt": 1,
+      "status": "done",
+      "started": "2026-11-21T13:52:17+00:00",
+      "finished": "2026-11-21T13:52:18+00:00",
+      "exit": 0
+    },
+    "receipt_sha256": "6f434787561c1a634124cab801450ce47caf5ec5debcbf65805314de7840acfd",
+    "result_sha256": "1f014ce244ea690b1d40ecbb00abecc04eb6a72a8bd7789650397c9a9a0e39ca",
+    "result": {
+      "decision": "lane_partial",
+      "compared_at_step": 4882,
+      "checks": {
+        "gain_ratio": null,
+        "forgetting_ratio": 0.05344371402728906,
+        "beats_lora": true,
+        "beats_blockexp": true,
+        "replay_beats_lane_everywhere": false,
+        "blockexp_beats_lane_everywhere": false,
+        "lane_doors": {
+          "extra_gain": -1.3202844858169556,
+          "extra_forgetting": 6.095223020762205,
+          "gain_per_forgetting": -0.21660970916398964
+        },
+        "lane_wormholes": {
+          "extra_gain": -0.025020122528076172,
+          "extra_forgetting": -0.005878382362425327,
+          "gain_per_forgetting": null
+        },
+        "lane128": {
+          "extra_gain": -0.09301285445690155,
+          "extra_forgetting": -0.025999906472861767,
+          "gain_per_forgetting": null
+        }
+      },
+      "missing": []
+    },
+    "packages": {
+      "mlx": "0.32.4",
+      "mlx_lm": "0.32.2",
+      "numpy": "2.5.5",
+      "transformers": "5.23.0",
+      "tokenizers": "0.23.3"
+    }
+  },
+  "scale": {
+    "replay": {
+      "receipt": {
+        "job": "prog-e2-15b-replay",
+        "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+        "attempt": 1,
+        "status": "done",
+        "started": "2026-11-22T20:35:36+00:00",
+        "finished": "2026-11-22T22:54:37+00:00",
+        "exit": 0
+      },
+      "receipt_sha256": "d35b6a1bfd08cd24bfea2d535429af9b3f7f32dee5255f73324da2fa18609267",
+      "result_sha256": "fac072d5b4d1212c7f10beb60788f41d233cc3c7bd1609e7feaa58d0dffb704e",
+      "result": {
+        "decision": "diverged",
+        "arm": "replay",
+        "model": "qwen1.5b",
+        "curve": [
+          {
+            "step": 0,
+            "tokens": 0,
+            "icelandic": 3.7584391981363297,
+            "english": 2.460228994488716,
+            "python": 0.841267897747457,
+            "arc_easy": 0.69,
+            "hellaswag": 0.662
+          }
+        ],
+        "trainable_params": 1543714304,
+        "lr": 1e-05,
+        "steps": 33,
+        "planned_steps": 3051,
+        "tokens": 540672,
+        "stopped_early": false,
+        "diverged": true,
+        "start": {
+          "time": 7419.1,
+          "kind": "eval",
+          "step": 0,
+          "tokens": 0,
+          "train_loss": null,
+          "icelandic": 3.7584391981363297,
+          "english": 2.460228994488716,
+          "python": 0.841267897747457,
+          "arc_easy": 0.69,
+          "hellaswag": 0.662
+        },
+        "end": {
+          "time": 7419.1,
+          "kind": "eval",
+          "step": 0,
+          "tokens": 0,
+          "train_loss": null,
+          "icelandic": 3.7584391981363297,
+          "english": 2.460228994488716,
+          "python": 0.841267897747457,
+          "arc_easy": 0.69,
+          "hellaswag": 0.662
+        },
+        "icelandic_gain": 0.0,
+        "forgetting": 0.0,
+        "benchmarks": {
+          "arc_easy": [
+            0.69,
+            0.69
+          ],
+          "hellaswag": [
+            0.662,
+            0.662
+          ]
+        },
+        "english_change": 0.0,
+        "python_change": 0.0
+      },
+      "packages": {
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "numpy": "2.5.5",
+        "transformers": "5.23.0",
+        "tokenizers": "0.23.3"
+      }
+    },
+    "blockexp": {
+      "receipt": {
+        "job": "prog-e2-15b-blockexp",
+        "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+        "attempt": 2,
+        "status": "failed",
+        "started": "2026-11-22T22:54:38+00:00",
+        "finished": "2026-11-23T02:01:10+00:00",
+        "exit": 1
+      },
+      "receipt_sha256": "938683936032e7551f1176ad53b7555f2aab4f12886541dd9812f5905f2b613f",
+      "result_sha256": null,
+      "result": {},
+      "packages": {
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "numpy": "2.5.5",
+        "transformers": "5.23.0",
+        "tokenizers": "0.23.3"
+      }
+    },
+    "lane": {
+      "receipt": {
+        "job": "prog-e2-15b-lane",
+        "revision": "4982b3395c2cace1c4295be8e0a47d93b099218a",
+        "attempt": 2,
+        "status": "done",
+        "started": "2026-11-23T02:01:11+00:00",
+        "finished": "2026-11-23T10:56:39+00:00",
+        "exit": 0
+      },
+      "receipt_sha256": "bb083dd0c6e42e838b5587c428ab22c3921c51272a996f47dc49bcad5f657f80",
+      "result_sha256": "cc4525845d30b94e1815a5069af7164fc2a783867e07933f03da1255196a7c17",
+      "result": {
+        "decision": "trained",
+        "arm": "lane",
+        "model": "qwen1.5b",
+        "curve": [
+          {
+            "step": 0,
+            "tokens": 0,
+            "icelandic": 3.7584391981363297,
+            "english": 2.460228994488716,
+            "python": 0.841267897747457,
+            "arc_easy": 0.69,
+            "hellaswag": 0.662
+          },
+          {
+            "step": 500,
+            "tokens": 8192000,
+            "icelandic": 2.8164879232645035,
+            "english": 2.560297518968582,
+            "python": 0.904071282595396,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1000,
+            "tokens": 16384000,
+            "icelandic": 2.656667947769165,
+            "english": 2.5650599002838135,
+            "python": 0.9124347474426031,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 1500,
+            "tokens": 24576000,
+            "icelandic": 2.581783652305603,
+            "english": 2.5482096076011658,
+            "python": 0.903912503272295,
+            "arc_easy": 0.644,
+            "hellaswag": 0.652
+          },
+          {
+            "step": 2000,
+            "tokens": 32768000,
+            "icelandic": 2.5234696567058563,
+            "english": 2.5404781699180603,
+            "python": 0.9035569150000811,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 2500,
+            "tokens": 40960000,
+            "icelandic": 2.4871942549943924,
+            "english": 2.532063290476799,
+            "python": 0.8997945934534073,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3000,
+            "tokens": 49152000,
+            "icelandic": 2.467713326215744,
+            "english": 2.5281599164009094,
+            "python": 0.9001427032053471,
+            "arc_easy": null,
+            "hellaswag": null
+          },
+          {
+            "step": 3051,
+            "tokens": 49987584,
+            "icelandic": 2.467441275715828,
+            "english": 2.5266485065221786,
+            "python": 0.8984952084720135,
+            "arc_easy": 0.626,
+            "hellaswag": 0.65
+          }
+        ],
+        "trainable_params": 59163648,
+        "lr": 0.001,
+        "steps": 3051,
+        "planned_steps": 3051,
+        "tokens": 49987584,
+        "stopped_early": false,
+        "diverged": false,
+        "start": {
+          "time": 209.6,
+          "kind": "eval",
+          "step": 0,
+          "tokens": 0,
+          "train_loss": null,
+          "icelandic": 3.7584391981363297,
+          "english": 2.460228994488716,
+          "python": 0.841267897747457,
+          "arc_easy": 0.69,
+          "hellaswag": 0.662
+        },
+        "end": {
+          "time": 32111.6,
+          "kind": "eval",
+          "step": 3051,
+          "tokens": 49987584,
+          "train_loss": 2.394474446773529,
+          "icelandic": 2.467441275715828,
+          "english": 2.5266485065221786,
+          "python": 0.8984952084720135,
+          "arc_easy": 0.626,
+          "hellaswag": 0.65
+        },
+        "icelandic_gain": 1.2909979224205017,
+        "forgetting": 0.061823411379009485,
+        "benchmarks": {
+          "arc_easy": [
+            0.69,
+            0.626
+          ],
+          "hellaswag": [
+            0.662,
+            0.65
+          ]
+        },
+        "english_change": 0.06641951203346252,
+        "python_change": 0.057227310724556446
+      },
+      "packages": {
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "numpy": "2.5.5",
+        "transformers": "5.23.0",
+        "tokenizers": "0.23.3"
+      }
+    }
+  }
+}
