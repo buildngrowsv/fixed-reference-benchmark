@@ -77,3 +77,5 @@ The study does not test reasoning, larger data budgets, learned endpoints or the
 ## Reproduce the results
 
 Run `python verify.py` in the study directory with Python 3.12 and NumPy 2.5.5. The [verification guide](REPRODUCE.md) covers the [per-window scores](scores.json), [full results](summary.json), [primary protocol](protocols/E6.md), [secondary protocol](protocols/E6-source-controls.md) and optional training procedure. The CPU check needs no training text or weights.
+
+[Pubroot submission and review](https://github.com/buildngrowsv/pubroot-website/issues/630) · [Pinned evidence](https://github.com/buildngrowsv/fixed-reference-benchmark/tree/8b85e20a3cb82430e8269faa3b9b1a410194f7df/depth_shortcuts)
