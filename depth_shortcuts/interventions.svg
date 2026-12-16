@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="512" viewBox="0 0 1080 512" role="img" aria-labelledby="title desc">
+<title id="title">Removing the shortcut confounds message and scale</title>
+<desc id="desc">Loss increases by about 0.178 nats when the whole shortcut is removed, 0.015 with the message removed but the 0.75 multiplier retained, and 0.0024 when only the original output magnitude is preserved. Keeping only direction increases loss by about 0.187.</desc>
+<rect width="1080" height="512" rx="15" fill="#101c2b"/>
+<g font-family="system-ui, sans-serif" font-size="19" fill="#e7efff">
+<text x="36" y="55" font-size="29" font-weight="650">What matters when a depth shortcut is removed?</text>
+<text x="36" y="92" fill="#b5c7db">Extra loss versus the intact model, in nats per target token</text>
+<text x="36" y="143" font-size="16" fill="#b5c7db">Intervention at four junctions</text>
+<text x="924" y="143" fill="#64ddd2" text-anchor="middle" font-size="16">Seed 61</text><text x="1017" y="143" fill="#ffbc79" text-anchor="middle" font-size="16">Seed 62</text>
+<path d="M318 164v256" stroke="#69829b"/><text x="318" y="143" fill="#b5c7db" text-anchor="middle" font-size="16">0.00</text>
+<path d="M450 164v256" stroke="#2e4159"/><text x="450" y="143" fill="#b5c7db" text-anchor="middle" font-size="16">0.05</text>
+<path d="M582 164v256" stroke="#2e4159"/><text x="582" y="143" fill="#b5c7db" text-anchor="middle" font-size="16">0.10</text>
+<path d="M714 164v256" stroke="#2e4159"/><text x="714" y="143" fill="#b5c7db" text-anchor="middle" font-size="16">0.15</text>
+<path d="M846 164v256" stroke="#2e4159"/><text x="846" y="143" fill="#b5c7db" text-anchor="middle" font-size="16">0.20</text>
+<text x="36" y="203">Remove entire junction</text>
+<g fill="#64ddd2"><path d="M760.396 189H812.752 M760.396 185v8 M812.752 185v8" stroke="#64ddd2" stroke-width="2.4"/><circle cx="785.788" cy="189" r="5.5"/><text font-variant-numeric="tabular-nums" x="924" text-anchor="middle" y="203">0.1772</text></g>
+<g fill="#ffbc79"><path d="M763.738 205H816.167 M763.738 201v8 M816.167 201v8" stroke="#ffbc79" stroke-width="2.4"/><path d="M789.269 199l6 6 -6 6 -6 -6Z"/><text font-variant-numeric="tabular-nums" x="1017" text-anchor="middle" y="203">0.1785</text></g>
+<text x="36" y="267">Keep fixed multiplier</text>
+<g fill="#64ddd2"><path d="M350.774 253H358.850 M350.774 249v8 M358.850 249v8" stroke="#64ddd2" stroke-width="2.4"/><circle cx="354.789" cy="253" r="5.5"/><text font-variant-numeric="tabular-nums" x="924" text-anchor="middle" y="267">0.0139</text></g>
+<g fill="#ffbc79"><path d="M353.831 269H362.953 M353.831 265v8 M362.953 265v8" stroke="#ffbc79" stroke-width="2.4"/><path d="M358.436 263l6 6 -6 6 -6 -6Z"/><text font-variant-numeric="tabular-nums" x="1017" text-anchor="middle" y="267">0.0153</text></g>
+<text x="36" y="331">Keep magnitude only</text>
+<g fill="#64ddd2"><path d="M323.452 317H326.099 M323.452 313v8 M326.099 313v8" stroke="#64ddd2" stroke-width="2.4"/><circle cx="324.778" cy="317" r="5.5"/><text font-variant-numeric="tabular-nums" x="924" text-anchor="middle" y="331">0.0026</text></g>
+<g fill="#ffbc79"><path d="M322.544 333H325.032 M322.544 329v8 M325.032 329v8" stroke="#ffbc79" stroke-width="2.4"/><path d="M323.799 327l6 6 -6 6 -6 -6Z"/><text font-variant-numeric="tabular-nums" x="1017" text-anchor="middle" y="331">0.0022</text></g>
+<text x="36" y="395">Keep direction only</text>
+<g fill="#64ddd2"><path d="M782.824 381H836.476 M782.824 377v8 M836.476 377v8" stroke="#64ddd2" stroke-width="2.4"/><circle cx="808.928" cy="381" r="5.5"/><text font-variant-numeric="tabular-nums" x="924" text-anchor="middle" y="395">0.1860</text></g>
+<g fill="#ffbc79"><path d="M787.076 397H841.181 M787.076 393v8 M841.181 393v8" stroke="#ffbc79" stroke-width="2.4"/><path d="M813.365 391l6 6 -6 6 -6 -6Z"/><text font-variant-numeric="tabular-nums" x="1017" text-anchor="middle" y="395">0.1876</text></g>
+<path d="M36 442h1008" stroke="#35495c"/><text x="36" y="480" fill="#b5c7db" font-size="17">Whiskers show 95% intervals from 10,000 paired window resamples. Higher values mean worse predictions.</text></g></svg>

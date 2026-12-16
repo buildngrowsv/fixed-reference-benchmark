@@ -1,0 +1,44 @@
+[
+  {
+    "dataset": "HuggingFaceFW/fineweb-2",
+    "revision": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+    "file": "data/cym_Latn/test/000_00000.parquet",
+    "size": 12464718,
+    "sha256": "8e21e5d68f968891f83b97ff20d2049af4b0fc6f3f915d81c27976fec338e1d2"
+  },
+  {
+    "dataset": "HuggingFaceFW/fineweb-2",
+    "revision": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+    "file": "data/cym_Latn/train/000_00000.parquet",
+    "size": 1185655461,
+    "sha256": "2e82ec4f4a2aa1bbe6051660b62886291b15e4db77d6d128c7d8c2c04496f44e"
+  },
+  {
+    "dataset": "HuggingFaceFW/fineweb-edu",
+    "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+    "file": "sample/10BT/000_00000.parquet",
+    "size": 2152819114,
+    "sha256": "b1ba7b2ce4cb5ea6ef42dca40263eabb85f37700d01693a68e9b30a31d78e871"
+  },
+  {
+    "dataset": "codeparrot/codeparrot-clean",
+    "revision": "35a59fb025bc0a102f7d96eac09d145b896d487b",
+    "file": "file-000000000001.json.gz",
+    "size": 246127841,
+    "sha256": "3726a0239b5cb7d0ef3ea36886c533d0becc7404217763015559edb546d53c94"
+  },
+  {
+    "dataset": "codeparrot/codeparrot-clean",
+    "revision": "35a59fb025bc0a102f7d96eac09d145b896d487b",
+    "file": "file-000000000002.json.gz",
+    "size": 247721570,
+    "sha256": "90a573501de640c3e0e6f1b3508306febc96faf6061bb33c67894c168a1879c6"
+  },
+  {
+    "dataset": "codeparrot/codeparrot-clean-valid",
+    "revision": "4db92d2ec0c1b4c41eeb439cfae16854511d9dcd",
+    "file": "file-000000000054.json.gz",
+    "size": 142180683,
+    "sha256": "7f8c20a737c9084779bcdb853325ad4774d0db52c74aa2a63fd658d6787eb35b"
+  }
+]
