@@ -4,17 +4,25 @@
 
 ## Recent studies
 
-These studies have public evidence packages. Publication status was checked against the project record on December 18, 2026.
+Each study links to its original evidence package. Pubroot status was checked on December 19, 2026.
 
 | Study | Code and data | Pubroot |
 | --- | --- | --- |
-| [E6 · Depth shortcuts](depth_shortcuts/) | [Training](depth_shortcuts/e6/train.py) · [Scores](depth_shortcuts/scores.json) · [Checks](depth_shortcuts/REPRODUCE.md) · [Pinned evidence](https://github.com/buildngrowsv/fixed-reference-benchmark/tree/8b85e20a3cb82430e8269faa3b9b1a410194f7df/depth_shortcuts) | [Submission 630](https://github.com/buildngrowsv/pubroot-website/issues/630) stopped at topic availability validation before review |
-| [E8 · Memory connections](memory_connections/) | [Training](experiment_code/e8/main_train.py) · [Growth](experiment_code/e8/growth.py) · [Measurements](memory_connections/evidence.json) · [Pinned evidence](https://github.com/buildngrowsv/fixed-reference-benchmark/tree/09466dd7bf706f57f482f73724f0bad51499a7d1/memory_connections) | Unsubmitted |
-| [Control 57 · Gate eligibility](gate_eligibility/) | [Interventions](experiment_code/control57/family.py) · [Counts](gate_eligibility/control57-counts.csv) · [Pinned evidence](https://github.com/buildngrowsv/fixed-reference-benchmark/tree/ce1417ec07ae94629299c54ab2280d7ad1520c97/gate_eligibility) | Unsubmitted |
+| [E6 · Depth shortcuts](depth_shortcuts/) | [Training](depth_shortcuts/e6/train.py) · [Scores](depth_shortcuts/scores.json) · [Checks](depth_shortcuts/REPRODUCE.md) · [Pinned evidence](https://github.com/buildngrowsv/fixed-reference-benchmark/tree/8b85e20a3cb82430e8269faa3b9b1a410194f7df/depth_shortcuts) | [Published article](https://pubroot.com/ai/llm-benchmarks/a-fixed-multiplier-recovered-over-91-of-the-loss-penalty-from-removing-learned-depth-shortcuts/) · [Review 630](https://github.com/buildngrowsv/pubroot-website/issues/630) |
+| [E8 · Memory connections](memory_connections/) | [Training](experiment_code/e8/main_train.py) · [Growth](experiment_code/e8/growth.py) · [Measurements](memory_connections/evidence.json) · [Pinned evidence](https://github.com/buildngrowsv/fixed-reference-benchmark/tree/09466dd7bf706f57f482f73724f0bad51499a7d1/memory_connections) | [Published article](https://pubroot.com/ai/llm-benchmarks/reassigning-trained-memory-connections-hurt-prediction-more-than-removing-them/) · [Review 639](https://github.com/buildngrowsv/pubroot-website/issues/639) |
+| [Control 57 · Gate eligibility](gate_eligibility/) | [Interventions](experiment_code/control57/family.py) · [Counts](gate_eligibility/control57-counts.csv) · [Pinned evidence](https://github.com/buildngrowsv/fixed-reference-benchmark/tree/ce1417ec07ae94629299c54ab2280d7ad1520c97/gate_eligibility) | [Published article](https://pubroot.com/ai/llm-benchmarks/when-a-memory-gate-test-cannot-succeed/) · [Review 640](https://github.com/buildngrowsv/pubroot-website/issues/640) |
 
 ## Published articles
 
-Each title opens the article on Pubroot. The study page gives context and additional materials. The last two columns link to specific revisions of a program or verifier and a result file. Some studies release summaries or audit records only. All 43 article pages linked back to this repository when checked on December 18, 2026.
+Each title opens the article on Pubroot. The study page gives context and additional materials. The last two columns link to specific revisions of a program or verifier and a result file. Some studies release summaries or audit records only. All 46 articles link back to this repository. The first 43 links were verified on December 18, 2026 and the additional links on December 19, 2026.
+
+### Language model memory and control
+
+| Pubroot article | Study | Code | Results |
+| --- | --- | --- | --- |
+| [A fixed multiplier recovered over 91% of the loss penalty from removing learned depth shortcuts](https://pubroot.com/ai/llm-benchmarks/a-fixed-multiplier-recovered-over-91-of-the-loss-penalty-from-removing-learned-depth-shortcuts/) | [Study](depth_shortcuts/README.md) | [train.py](https://github.com/buildngrowsv/fixed-reference-benchmark/blob/8b85e20a3cb82430e8269faa3b9b1a410194f7df/depth_shortcuts/e6/train.py) | [scores.json](https://github.com/buildngrowsv/fixed-reference-benchmark/blob/8b85e20a3cb82430e8269faa3b9b1a410194f7df/depth_shortcuts/scores.json) |
+| [Reassigning trained memory connections hurt prediction more than removing them](https://pubroot.com/ai/llm-benchmarks/reassigning-trained-memory-connections-hurt-prediction-more-than-removing-them/) | [Study](memory_connections/README.md) | [main_train.py](https://github.com/buildngrowsv/fixed-reference-benchmark/blob/1ca98b9f6f54cd1d6570f64ba53b2e6c672ed057/experiment_code/e8/main_train.py) | [evidence.json](https://github.com/buildngrowsv/fixed-reference-benchmark/blob/09466dd7bf706f57f482f73724f0bad51499a7d1/memory_connections/evidence.json) |
+| [When a memory gate test cannot succeed](https://pubroot.com/ai/llm-benchmarks/when-a-memory-gate-test-cannot-succeed/) | [Study](gate_eligibility/README.md) | [family.py](https://github.com/buildngrowsv/fixed-reference-benchmark/blob/1ca98b9f6f54cd1d6570f64ba53b2e6c672ed057/experiment_code/control57/family.py) | [control57-counts.csv](https://github.com/buildngrowsv/fixed-reference-benchmark/blob/ce1417ec07ae94629299c54ab2280d7ad1520c97/gate_eligibility/control57-counts.csv) |
 
 ### Board editing and early memory
 
