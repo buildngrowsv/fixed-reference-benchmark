@@ -1,0 +1,17 @@
+rates,placement,seed,gap,first_correct,second_correct,both_correct,same_first,same_second,both_wrong,pairs_with_tie,tied_questions,changed_margins,strict_flips,recipient,transfer,joint
+uniform,search,71,4,75,51,2,71,46,2,7,7,44,0,0,0,0
+uniform,search,71,16,64,64,0,64,64,0,0,0,98,0,0,0,0
+uniform,search,72,4,53,72,1,52,71,2,2,2,57,0,0,0,0
+uniform,search,72,16,56,72,0,55,72,0,1,1,54,0,0,0,0
+varied,search,71,4,88,40,0,88,40,0,0,0,45,0,0,0,0
+varied,search,71,16,56,72,0,56,72,0,0,0,140,0,0,0,0
+varied,search,72,4,73,54,4,68,50,4,2,2,48,0,0,0,0
+varied,search,72,16,59,67,2,57,65,4,0,0,83,0,0,0,0
+uniform,random,71,4,70,57,3,65,54,2,4,4,32,0,0,0,0
+uniform,random,71,16,57,71,1,56,69,1,1,1,83,0,0,0,0
+uniform,random,72,4,51,78,4,45,74,3,2,2,47,0,0,0,0
+uniform,random,72,16,56,71,2,54,68,2,2,2,81,0,0,0,0
+varied,random,71,4,88,40,0,88,40,0,0,0,43,0,0,0,0
+varied,random,71,16,64,64,0,64,64,0,0,0,142,0,0,0,0
+varied,random,72,4,60,67,1,58,66,1,2,2,48,0,0,0,0
+varied,random,72,16,46,79,1,43,77,1,6,6,67,0,0,0,0
