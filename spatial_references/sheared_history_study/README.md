@@ -1,5 +1,7 @@
 # Pooling sparse detector frames recovered all 64 tilted-wall offset vectors
 
+[Published article on Pubroot](https://pubroot.com/cs/algorithms/pooling-sparse-detector-frames-recovered-all-64-tilted-wall-offset-vectors/)
+
 Across eight **192³** worlds, pooling earlier offset evidence raised exact offset recovery from **26 of 64** to **64 of 64** in the scored tilted rounds. The pooled controller retained **70.18%** of whole words, versus **68.79%** for the current-frame estimator and **70.26%** with supplied geometry. It gained **1.39 percentage points** over the current-frame estimator (95% paired interval +0.96 to +1.87). The deficit to exact geometry was **0.08 points** and cleared the prespecified margin.
 
 ![Word retention and exact offset recovery on paired tilted worlds](pooled.png)

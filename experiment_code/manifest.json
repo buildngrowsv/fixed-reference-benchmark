@@ -1,0 +1,216 @@
+{
+  "format": 1,
+  "paths_relative_to": "experiment_code",
+  "stages": {
+    "train": "E8 training and graph support",
+    "replay": "E8 checkpoint replay",
+    "analysis": "E8 statistical review",
+    "reduced": "E8 numerical export",
+    "control": "Control 57 paired intervention study",
+    "depth_shortcuts": "Public E6 support at 8b85e20a3cb82430e8269faa3b9b1a410194f7df",
+    "release": "Package layout"
+  },
+  "files": {
+    "common/__init__.py": {
+      "scope": "package marker",
+      "stage": "release",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "common/ckpt.py": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "e359566db3c3382827097c5039ade91dd0766a282dfc9a91525608d83432f2b3"
+    },
+    "common/early_data.py": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "fb195817eb7521a6164f87085c902d2e5e240750c78e95e9938ca558cc072293"
+    },
+    "common/job.py": {
+      "scope": "public support",
+      "stage": "depth_shortcuts",
+      "sha256": "ecff2c873bc6e9ddf760408f4d93ad62617e397a9e4340fd2732b21d4c05aeaa"
+    },
+    "common/paths.py": {
+      "scope": "public support",
+      "stage": "depth_shortcuts",
+      "sha256": "339aea8ac7d683e14eb80eaa5fc3093476357ce9a02996cbfa80191321eadf82"
+    },
+    "common/textdata.py": {
+      "scope": "public support",
+      "stage": "depth_shortcuts",
+      "sha256": "df8a5045204bdcead66c863ba5d89c91b3c85ec8aab5cda8b199c8465645a488"
+    },
+    "control57/__init__.py": {
+      "scope": "package marker",
+      "stage": "release",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "control57/decoder.py": {
+      "scope": "verbatim",
+      "stage": "control",
+      "sha256": "bae4410630a19e0dd9f00dd8a7ea3698670963a75d7e12beeed8d105a6744e26"
+    },
+    "control57/effects.py": {
+      "scope": "verbatim",
+      "stage": "control",
+      "sha256": "00aa4d287f89c7fd25edae923301ac1340d994c588ee69f3c72b1feb4064f744"
+    },
+    "control57/family.py": {
+      "scope": "verbatim",
+      "stage": "control",
+      "sha256": "b6c1c85c4e92a8d561978f2df2a4d4177d5831b4505fe11bf73973b26e3722f6"
+    },
+    "control57/panel.py": {
+      "scope": "excerpt",
+      "stage": "control",
+      "sha256": "206444449653046278c26a9abbd530d40d7e9ad6de6b3ef98da5fcdc50e07263",
+      "selected": [
+        "TOKENIZER",
+        "check",
+        "sha",
+        "strings",
+        "manifest",
+        "draws",
+        "draw_hash",
+        "bounds"
+      ]
+    },
+    "e3/__init__.py": {
+      "scope": "package marker",
+      "stage": "release",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "e3/model.py": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "12b35a0eeadf291a477c62ef1b4bb4b7dad90fb082cc697b33c0b1c0a1f7e460"
+    },
+    "e3/trainer.py": {
+      "scope": "public support",
+      "stage": "depth_shortcuts",
+      "sha256": "96140d7871cd16ab780595d265cbbdcfb135da438ed53c35c91433db9f5193a3"
+    },
+    "e6/__init__.py": {
+      "scope": "package marker",
+      "stage": "release",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "e6/hashes.json": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "d7e6f0e36d9e5d9002527379932d71ab5b6f9ff02f368c1d49731617f94d5529"
+    },
+    "e6/replay.py": {
+      "scope": "excerpt",
+      "stage": "replay",
+      "sha256": "c2fe08c510068e1d2dda1a1b3ed24e6313315a44527fa9ffb462e70ddd8d82bc",
+      "selected": [
+        "sha",
+        "safe",
+        "nll"
+      ]
+    },
+    "e6/train.py": {
+      "scope": "excerpt",
+      "stage": "train",
+      "sha256": "402f695ed14d24c644bf472774d5b3f17b0e4a0600f2a83204aa86516fa076cd",
+      "selected": [
+        "DOMAINS",
+        "SIZES",
+        "get_data",
+        "scores"
+      ]
+    },
+    "e7/__init__.py": {
+      "scope": "package marker",
+      "stage": "release",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "e7/audit_search.py": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "92192214ca28ce6c903d86d7afc840c157dbfcca12d128840e5caa099e67aa8e"
+    },
+    "e7/hashes.json": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "2540c6c6fa22c37af87335d3d2e3cc0ac921818fe945a9945bef77db711a30be"
+    },
+    "e7/model.py": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "e8be22aae7f1d381cc98efd7129e88a4cc14816870112b642a942b971636c979"
+    },
+    "e7/replay.py": {
+      "scope": "excerpt",
+      "stage": "replay",
+      "sha256": "31a9bb0bdbd11845cb9cd2338402796c853a9cb930d012f1e5abea5305a4466e",
+      "selected": [
+        "TOL",
+        "memory_filter",
+        "connect",
+        "predict",
+        "inputs"
+      ]
+    },
+    "e7/train.py": {
+      "scope": "excerpt with local default path",
+      "stage": "train",
+      "sha256": "16cd8ec108edf104a821cff18c438b60ec7df64b6d46424b5072395c1061006e",
+      "selected": [
+        "data"
+      ]
+    },
+    "e8/__init__.py": {
+      "scope": "package marker",
+      "stage": "release",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "e8/analyze.py": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "da186f43df73fcbfb8f525976aef2032096eadd7d1d4d3c7a2cad6f03c81cae1"
+    },
+    "e8/audit.py": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "a1a22af0774ab16d3fdb9b97f1db458dc3d36b68057aeb9b8f50780b1ed3c531"
+    },
+    "e8/check_statistics.py": {
+      "scope": "verbatim",
+      "stage": "analysis",
+      "sha256": "b8c3fa55e5a722156e789edd261951854f37ba8ff0ec605aef34e7b22995c646"
+    },
+    "e8/growth.py": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "87fe4b205856a5736b03c520ab189bad0e3713964213c11e0ccb97ebf361c302"
+    },
+    "e8/main_history.py": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "0892ef2fafed2229810cbbabd9ce80339e59c09442f12ea58f7456e4db2b8f34"
+    },
+    "e8/main_train.py": {
+      "scope": "verbatim",
+      "stage": "train",
+      "sha256": "26a80ec7dab23baf833ad2feeaa136a6702b1d169ded3b15fba160e41d541254"
+    },
+    "e8/reduced.py": {
+      "scope": "verbatim",
+      "stage": "reduced",
+      "sha256": "05e4b9959bcfdc2be4a097e124fb0c571a3ec93dbceab10e20a0f524defb1ce6"
+    },
+    "e8/replay.py": {
+      "scope": "verbatim",
+      "stage": "replay",
+      "sha256": "ef9a1c4e07422fce71e34d6c45abdd3a1e58d0f52f4cee4f7b3cd37868027212"
+    },
+    "e8/review.py": {
+      "scope": "verbatim",
+      "stage": "analysis",
+      "sha256": "d34344eebea9e63ced9bfb44b01aa382210c1dfd9d18ce4c72a902eaf40957ae"
+    }
+  }
+}

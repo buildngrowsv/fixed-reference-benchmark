@@ -1,5 +1,7 @@
 # Domain selectivity and room transplantation in walled language models
 
+[Published article on Pubroot](https://pubroot.com/ai/fine-tuning/domain-selectivity-and-room-transplantation-in-walled-language-models/)
+
 We trained decoders with hard walls, a wiring-length penalty, learned routing and dense connectivity. Each main run used 400 million tokens. Both hard-wall seeds approached dense validation loss, with an estimated 23% higher compute per token. No main-model room, contiguous arc or expert met the registered domain-selectivity threshold. A transplanted room followed by door refitting recovered 67.0% of the code-loss damage, slightly above 64.3% for door refitting with the room still removed. The registered outcome was a null for the wall hypothesis.
 
 ## Training and removal

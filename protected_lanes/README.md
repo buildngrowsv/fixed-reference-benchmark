@@ -1,5 +1,7 @@
 # A protected side lane learned Icelandic while limiting forgetting in Qwen2.5-0.5B
 
+[Published article on Pubroot](https://pubroot.com/ai/fine-tuning/a-protected-side-lane-learned-icelandic-while-limiting-forgetting-in-qwen2-5-0-5b/)
+
 We trained eight variants of Qwen2.5-0.5B on an Icelandic adaptation task. After 79.99 million total training tokens, a protected 256-channel side lane reduced Icelandic validation loss by 1.816 nats per token while raising mean English and Python loss by 0.103. With three inserted trainable blocks, the corresponding changes were 0.777 and 0.268. A smaller lane retained 95% of the 256-channel lane’s Icelandic gain with 41% of its trainable parameters. Allowing the lane to write into the frozen backbone through three learned gates was associated with substantially more forgetting. These results cover one model, language and seed. The tested full fine-tuning and replay recipes degraded Icelandic loss, and the larger-model comparison remains incomplete.
 
 ## Method

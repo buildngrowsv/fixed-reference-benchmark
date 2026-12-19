@@ -1,5 +1,7 @@
 # A narrower Python byte predictor retains comparable accuracy across six external projects
 
+[Published article on Pubroot](https://pubroot.com/ai/fine-tuning/a-narrower-python-byte-predictor-retains-comparable-accuracy-across-six-external-projects/)
+
 Two transformers pretrained on CPython adapted for the same 8,192 updates to NumPy, SciPy and Matplotlib. The compact model, carrying an early 64-channel state past seven narrower blocks, used 26.83M parameters versus 31.99M for its full-width counterpart. On six disjoint external projects it scored 1.39958 bits per byte versus 1.39934 for the larger model. The paired difference of +0.00024 had a 95% within-project file-bootstrap interval of −0.00295 to +0.00342. All six project point differences were below the prespecified 0.02 loss margin. Both models improved on the new domain while losing accuracy on the original CPython test windows.
 
 ![Sealed minus readable loss on six held-out numerical Python projects](external.png)

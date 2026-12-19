@@ -1,0 +1,8 @@
+{
+  "code.train.u32": "6a77ddb2ad2c47c86b3f88de7a0fa7299d0ffcb41739415f62aa336268ae6c27",
+  "code.val.u32": "3d5cfc1d2775836d80aaa51ada5549ac03da1e11ac4017d4efbd303d414dbd6d",
+  "english.train.u32": "f54499eb4515c1f095eaaf3670a8eecc52dd617c6d7b5f7de68b528064754c3e",
+  "english.val.u32": "2effeab22dacb4e6b12344c5fa20fd210a66cfa7cb8e36fc77d76446dc59a2ce",
+  "welsh.train.u32": "2fab32e1fa6e82bc895ed3a2b567e6120feaa1104cdc48f450f5aeaab1e9afd5",
+  "welsh.val.u32": "f717b320da69a7d3e77704db906fdd42c2ce45a7e78f64b6750d8d7e65b2ff7f"
+}

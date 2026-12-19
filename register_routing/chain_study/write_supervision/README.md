@@ -1,5 +1,7 @@
 # Choosing one write at every hop restores clean and edited recall
 
+[Published article on Pubroot](https://pubroot.com/ai/fine-tuning/choosing-one-write-at-every-hop-restores-clean-and-edited-recall/)
+
 Direct final-write supervision scored 87–88% on every unseen edit type across a convolutional and a recurrent host. It slightly reduced clean accuracy. Changing only how the fitted router followed links gave 100% clean, current-link and obsolete-link accuracy in both hosts on a separate panel. The same inference change worked with the original answer-trained donor and with both independently pretrained native controls. The improvement came from choosing one record at each intermediate step in this structured task.
 
 ![Accuracy ranges across both hosts and both draws for each training and inference combination](routing-comparison.png)

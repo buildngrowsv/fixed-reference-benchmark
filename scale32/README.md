@@ -1,5 +1,7 @@
 # A wider reference solved delayed recall but left board editing below a copy shortcut
 
+[Published article on Pubroot](https://pubroot.com/data/statistics/a-wider-reference-solved-delayed-recall-but-left-board-editing-below-a-copy-shortcut/)
+
 ## Abstract
 
 Does a four-value reference limit the performance of a feed-forward network? We increased the network width to 256 and compared four protected values, 32 protected values, and 32 initially identical writable values. On a 16-square board-editing task, the three models scored 40.59%, 40.35%, and 39.79% respectively on balanced restore-sensitive queries. Copying the original color scored 50%. We then erased the working state so the reference was the only way information could survive a context switch. Old-color recall rose from 34.25% with four protected values to 99.99% with 32. A writable 32-value reference reached 99.96%. These results identify a capacity effect in a constructed bottleneck. The editing task exposed a separate difficulty using old information to apply an update.
