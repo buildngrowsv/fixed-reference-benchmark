@@ -1,8 +1,10 @@
 # Which of two values does a model remember?
 
-[Read the paper](paper.md) · [Model and interventions](e9/model.py) · [Data generator](e9/data.py) · [Results](results.json)
+[Published on Pubroot](https://pubroot.com/ai/llm-benchmarks/swapping-eight-write-weights-switched-which-value-a-transformer-recalled/) · [Paper](paper.md) · [Model and interventions](e9/model.py) · [Data generator](e9/data.py) · [Results](results.json)
 
 In one matched pair both transformers answered every unedited question correctly. Switching off the extra branch left the fixed model at 2,041 out of 2,048 main answers and the adaptive model at 168. Changing the split alone selected a different item. The two write locations were given to the models.
+
+[Submission](https://github.com/buildngrowsv/pubroot-website/issues/649) · [Automated text-only review, 7.6/10](https://github.com/buildngrowsv/pubroot-website/issues/649#issuecomment-7944050737) · [Original evidence](https://github.com/buildngrowsv/fixed-reference-benchmark/tree/c3797659b035ea8d8dd55f2f4025468d4437f627/write_allocation)
 
 ## Recount on CPU
 
